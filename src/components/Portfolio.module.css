@@ -52,74 +52,10 @@
   transition: transform 0.2s ease;
 }
 
-.carouselWrapper {
-  position: relative;
-}
-
-.carousel {
-  display: flex;
-  gap: 24px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-  padding: 4px 0 12px;
-}
-
-.carousel::-webkit-scrollbar {
-  display: none;
-}
-
-.carouselSlide {
-  flex: 0 0 calc(33.333% - 16px);
-  scroll-snap-align: start;
-  min-width: 260px;
-}
-
-.navArrow {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 10;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  border: 1px solid var(--color-divider);
-  background: var(--color-portfolio-bg);
-  color: var(--color-muted);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-.navArrow:hover {
-  border-color: var(--color-text);
-  color: var(--color-text);
-}
-
-.navLeft {
-  left: -18px;
-}
-
-.navRight {
-  right: -18px;
-}
-
 .grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
-}
-
-.placeholderCard {
-  padding: 48px 24px;
-  border: 1px solid var(--color-divider);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 16px;
 }
 
 .placeholderIcon {
@@ -257,15 +193,6 @@
 }
 
 @media (max-width: 900px) {
-  .carouselSlide {
-    flex: 0 0 calc(50% - 12px);
-    min-width: 220px;
-  }
-
-  .navArrow {
-    display: none;
-  }
-
   .grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -278,11 +205,6 @@
 }
 
 @media (max-width: 600px) {
-  .carouselSlide {
-    flex: 0 0 85%;
-    min-width: 0;
-  }
-
   .grid {
     grid-template-columns: 1fr;
   }

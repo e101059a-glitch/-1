@@ -1,18 +1,14 @@
-import { useState, useRef, useEffect } from 'react'
+import { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
-import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { ChevronRight } from 'lucide-react'
 import staticItems from '../portfolioData.js'
 import ProjectModal from './ProjectModal.jsx'
 import SplitText from './SplitText.jsx'
 import FadeImage from './FadeImage.jsx'
+import Coverflow from './Coverflow.jsx'
 import styles from './Portfolio.module.css'
 
 const heading = { zh: '作品集', en: 'Portfolio' }
-const placeholderTitle = { zh: '作品即將推出', en: 'Coming Soon' }
-const placeholderDesc = {
-  zh: '正在整理設計作品，敬請期待。',
-  en: 'Working on curating my projects.',
-}
 const viewText = { zh: '查看詳情', en: 'View Details' }
 const seeAllText = { zh: '查看全部作品', en: 'See All' }
 const collapseText = { zh: '收合', en: 'Collapse' }
@@ -29,22 +25,6 @@ function PlaceholderIcon() {
       <path d="M4 44 L22 28 L34 38 L44 26 L60 44" stroke="currentColor" strokeWidth="1.5" />
       <circle cx="20" cy="18" r="5" stroke="currentColor" strokeWidth="1.5" />
     </svg>
-  )
-}
-
-function PlaceholderCard({ lang, index }) {
-  return (
-    <motion.div
-      className={styles.placeholderCard}
-      initial={{ opacity: 0, y: 24 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.3 }}
-      transition={{ duration: 0.5, delay: index * 0.1, ease: 'easeOut' }}
-    >
-      <PlaceholderIcon />
-      <h3 className={styles.cardTitle}>{placeholderTitle[lang]}</h3>
-      <p className={styles.cardDescription}>{placeholderDesc[lang]}</p>
-    </motion.div>
   )
 }
 
@@ -114,7 +94,6 @@ function Portfolio({ lang }) {
   const [selectedIndex, setSelectedIndex] = useState(null)
   const [showAll, setShowAll] = useState(false)
   const [portfolioItems, setPortfolioItems] = useState(staticItems)
-  const scrollRef = useRef(null)
 
   useEffect(() => {
     const basePath = import.meta.env.BASE_URL
@@ -126,15 +105,7 @@ function Portfolio({ lang }) {
       .catch(() => {})
   }, [])
 
-  const hasItems = portfolioItems.length > 0
   const hasMore = portfolioItems.length > VISIBLE_COUNT
-
-  const scroll = (dir) => {
-    if (!scrollRef.current) return
-    const card = scrollRef.current.querySelector('[class*="projectCard"]')
-    const w = card ? card.offsetWidth + 24 : 320
-    scrollRef.current.scrollBy({ left: dir * w, behavior: 'smooth' })
-  }
 
   return (
     <section id="portfolio" className={styles.portfolio}>
@@ -165,37 +136,12 @@ function Portfolio({ lang }) {
         </div>
 
         {!showAll && (
-          <div className={styles.carouselWrapper}>
-            {hasMore && (
-              <button type="button" className={`${styles.navArrow} ${styles.navLeft}`} onClick={() => scroll(-1)} aria-label={lang === 'zh' ? '上一個作品' : 'Previous'}>
-                <ChevronLeft size={20} strokeWidth={2} />
-              </button>
-            )}
-            <div className={styles.carousel} ref={scrollRef}>
-              {hasItems
-                ? portfolioItems.map((item, i) => (
-                    <div className={styles.carouselSlide} key={i}>
-                      <ProjectCard
-                        item={item}
-                        lang={lang}
-                        index={i}
-                        onClick={() => setSelectedIndex(i)}
-                      />
-                    </div>
-                  ))
-                : [1, 2, 3].map((id, i) => (
-                    <div className={styles.carouselSlide} key={id}>
-                      <PlaceholderCard lang={lang} index={i} />
-                    </div>
-                  ))
-              }
-            </div>
-            {hasMore && (
-              <button type="button" className={`${styles.navArrow} ${styles.navRight}`} onClick={() => scroll(1)} aria-label={lang === 'zh' ? '下一個作品' : 'Next'}>
-                <ChevronRight size={20} strokeWidth={2} />
-              </button>
-            )}
-          </div>
+          <Coverflow
+            items={portfolioItems}
+            lang={lang}
+            onOpen={setSelectedIndex}
+            paused={selectedIndex !== null}
+          />
         )}
 
         {showAll && (

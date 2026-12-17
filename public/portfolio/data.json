@@ -1,5 +1,87 @@
 [
   {
+    "cover": "portfolio/rota-hero.webp",
+    "title": {
+      "zh": "ROTA 旋流抽油煙機",
+      "en": "ROTA Rotating Range Hood"
+    },
+    "subtitle": {
+      "zh": "智慧廚房家電概念",
+      "en": "Smart Kitchen Appliance Concept"
+    },
+    "description": {
+      "zh": "油煙往哪飄，吸口就轉向哪裡。ROTA 把傳統寬大的罩體收成直徑 100 mm、長 890 mm 的貼牆圓柱機身，沿軸心旋轉讓吸口迎向油煙；AI 鏡頭判斷油煙走向，搭配手勢控制與爐面聯動，手沾了油也不必碰機身。",
+      "en": "Wherever the fumes drift, the intake turns to meet them. ROTA replaces the bulky hood with a wall-hugging cylinder, 100 mm in diameter and 890 mm long, that rotates on its axis toward the smoke. An AI camera reads the direction of the fumes, while gesture control and hob linking mean greasy hands never need to touch the unit."
+    },
+    "tags": [
+      "Concept Design",
+      "Smart Kitchen",
+      "Gesture Control"
+    ],
+    "process": [
+      {
+        "title": {
+          "zh": "痛點分析",
+          "en": "Pain Points"
+        },
+        "text": {
+          "zh": "吸口固定朝下，油煙容易逸散；罩體寬大，站在爐前會撞頭；手沾油還要按按鍵；油網難拆、越用越髒。",
+          "en": "A fixed downward intake lets fumes escape, a wide canopy catches your head, buttons demand greasy fingers, and filter mesh is hard to remove and only gets dirtier."
+        }
+      },
+      {
+        "title": {
+          "zh": "旋轉機構與造型",
+          "en": "Rotating Form"
+        },
+        "text": {
+          "zh": "以細長圓柱機身貼牆安裝，讓出頭部上方空間；軸承搭配減速馬達讓機身旋轉，吸口最大前傾 45°。",
+          "en": "A slim cylinder mounted against the wall clears the space above your head. Bearings and a geared motor rotate the body, tilting the intake up to 45°."
+        }
+      },
+      {
+        "title": {
+          "zh": "互動與清潔",
+          "en": "Interaction & Cleaning"
+        },
+        "text": {
+          "zh": "開火自動啟動，揮手即可調整風量與角度；以離心分油取代油網，油滴甩入透明集油杯，旋開直接沖洗。",
+          "en": "It starts when the hob lights, and a wave adjusts airflow and angle. Centrifugal separation replaces the mesh filter, flinging oil into a clear cup that unscrews for rinsing."
+        }
+      }
+    ],
+    "gallery": [
+      {
+        "src": "portfolio/rota-board-1.webp",
+        "caption": {
+          "zh": "產品表板-1",
+          "en": "Presentation Board 1"
+        }
+      },
+      {
+        "src": "portfolio/rota-board-2.webp",
+        "caption": {
+          "zh": "產品表板-2",
+          "en": "Presentation Board 2"
+        }
+      },
+      {
+        "src": "portfolio/rota-hero.webp",
+        "caption": {
+          "zh": "情境圖",
+          "en": "In Context"
+        }
+      },
+      {
+        "src": "portfolio/rota-exploded.webp",
+        "caption": {
+          "zh": "爆炸圖",
+          "en": "Exploded View"
+        }
+      }
+    ]
+  },
+  {
     "cover": "portfolio/S__4628507.jpg",
     "title": {
       "zh": "ERGO PEEL",
@@ -236,6 +318,156 @@
         "text": {
           "zh": "完成鋼材、玻璃、混凝土的組裝與發光核心整合，並以表板與實體拍攝呈現最終設計論述。",
           "en": "Assembled the steel, glass, and concrete elements with the integrated light core, and presented the final design through boards and product photography."
+        }
+      }
+    ]
+  },
+  {
+    "cover": "portfolio/reloop-hero.webp",
+    "title": {
+      "zh": "ReLoop 點滴袋",
+      "en": "ReLoop IV Bag"
+    },
+    "subtitle": {
+      "zh": "醫院減廢・點滴袋頸座概念設計",
+      "en": "Hospital Waste Reduction · IV Bag Neck Concept"
+    },
+    "description": {
+      "zh": "撕得開，才回收。ReLoop 在點滴袋與針頭之間加入一個頸座，用完後勾住拉環往下一拉，透明袋身與針頭就分開：袋身回收再利用，針頭留在頸座裡。血液若逆流到袋口，指示窗會由白轉紫，提醒這一袋不能撕。本案為概念設計，結構尚未實測。",
+      "en": "Only what comes apart gets recycled. ReLoop adds a neck piece between the IV bag and the needle: hook the ring, pull down, and the clear bag separates from the needle — the bag goes to recycling while the needle stays in the neck. If blood flows back to the port, an indicator window turns from white to purple, marking a bag that must not be torn. This is a concept design; the structure has not yet been tested."
+    },
+    "tags": [
+      "Concept Design",
+      "Sustainability",
+      "Medical Design"
+    ],
+    "process": [
+      {
+        "title": {
+          "zh": "斷點凹槽",
+          "en": "Break Groove"
+        },
+        "text": {
+          "zh": "頸座中間一圈實心薄塑膠，平常保持密封，勾住拉環往下一拉就斷。",
+          "en": "A ring of thin solid plastic around the neck stays sealed in use and snaps when the pull ring is drawn down."
+        }
+      },
+      {
+        "title": {
+          "zh": "逆流指示窗",
+          "en": "Backflow Window"
+        },
+        "text": {
+          "zh": "小窗位在穿刺管正上方，血液逆流時白色變紫色。有顏色，就不撕。",
+          "en": "A small window sits directly above the spike and turns purple on backflow. If it has colour, don't tear it."
+        }
+      },
+      {
+        "title": {
+          "zh": "回收流程",
+          "en": "Recycling Flow"
+        },
+        "text": {
+          "zh": "先排空、確認指示窗為白色，再拉開分類。袋身與頸座同屬 PVC，回收不必再分料。",
+          "en": "Drain first, check the window is white, then pull apart and sort. Bag and neck are both PVC, so no further material separation is needed."
+        }
+      }
+    ],
+    "gallery": [
+      {
+        "src": "portfolio/reloop-board.webp",
+        "caption": {
+          "zh": "兩個關鍵設計",
+          "en": "Two Key Features"
+        }
+      },
+      {
+        "src": "portfolio/reloop-poster.webp",
+        "caption": {
+          "zh": "主海報",
+          "en": "Poster"
+        }
+      },
+      {
+        "src": "portfolio/reloop-hero.webp",
+        "caption": {
+          "zh": "爆炸圖",
+          "en": "Exploded View"
+        }
+      }
+    ]
+  },
+  {
+    "cover": "portfolio/sip-hero.webp",
+    "title": {
+      "zh": "第一口 循環杯",
+      "en": "First Sip Reusable Cup"
+    },
+    "subtitle": {
+      "zh": "環境友善・循環杯概念設計",
+      "en": "Eco-friendly · Reusable Cup Concept"
+    },
+    "description": {
+      "zh": "循環杯推不動，不是因為洗不乾淨，而是洗過和用過的杯子長得一模一樣。第一口讓杯子自己記得被高溫洗過：清洗後記號鼓起，使用者親手一壓，就知道自己是第一個用的。",
+      "en": "Reusable cups struggle not because they can't be cleaned, but because a washed cup and a used one look exactly the same. First Sip lets the cup remember a hot wash: the marker springs back after washing, and pressing it yourself confirms you are the first to use it."
+    },
+    "tags": [
+      "Concept Design",
+      "Sustainability",
+      "Shape Memory"
+    ],
+    "process": [
+      {
+        "title": {
+          "zh": "提示方式一：杯底圓頂",
+          "en": "Method 1: Base Dome"
+        },
+        "text": {
+          "zh": "杯子倒扣上架、圓頂朝外；圓頂鼓起代表洗好，挑杯時手指一壓就凹下。",
+          "en": "Cups rest upside down with the dome facing out. A raised dome means clean; pressing it as you pick the cup pushes it in."
+        }
+      },
+      {
+        "title": {
+          "zh": "提示方式二：側面凹窩",
+          "en": "Method 2: Side Dimple"
+        },
+        "text": {
+          "zh": "凹窩位在拇指位置；薄膜繃平代表洗好，握杯一壓就陷進去，拿起杯子就是確認。",
+          "en": "The dimple sits where the thumb lands. A taut film means clean, and it sinks as you grip, so picking up the cup is the check."
+        }
+      },
+      {
+        "title": {
+          "zh": "材料與循環",
+          "en": "Material & Cycle"
+        },
+        "text": {
+          "zh": "以形狀記憶 TPU 雙料一次成形、不含金屬；常溫下壓痕固定，85°C 清洗時彈回原狀。僅供冷飲使用。",
+          "en": "Two-shot moulded with shape-memory TPU and no metal. The dent holds at room temperature and recovers in an 85°C wash. For cold drinks only."
+        }
+      }
+    ],
+    "gallery": [
+      {
+        "src": "portfolio/sip-board-1.webp",
+        "caption": {
+          "zh": "產品表板-1",
+          "en": "Presentation Board 1"
+        }
+      },
+      {
+        "src": "portfolio/sip-board-2.webp",
+        "caption": {
+          "zh": "產品表板-2",
+          "en": "Presentation Board 2"
+        }
+      },
+      {
+        "src": "portfolio/sip-hero.webp",
+        "caption": {
+          "zh": "兩種提示方式",
+          "en": "Two Indicator Methods"
         }
       }
     ]
