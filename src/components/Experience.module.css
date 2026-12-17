@@ -83,3 +83,23 @@
   font-size: 15px;
   line-height: 1.8;
 }
+
+.highlights {
+  margin-top: 12px;
+  padding-left: 18px;
+  list-style: disc;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* 全站把 li 的項目符號拿掉了，這裡要加回來 */
+.highlights li {
+  list-style: disc;
+}
+
+.note {
+  margin-top: 8px;
+  color: var(--color-muted);
+  font-size: 12px;
+}

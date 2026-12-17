@@ -79,7 +79,11 @@
           "en": "Exploded View"
         }
       }
-    ]
+    ],
+    "reflection": {
+      "zh": "做 ROTA 時最有感的是：與其把罩子做得更大，不如讓吸口自己靠近油煙。把問題從「吸力」換成「方向」，造型也跟著可以瘦下來。\n\n但會轉的機身也帶來新問題：油汙會不會卡住軸承、AI 在蒸氣裡看不看得清楚，這些目前都只是推論，需要做出原型才能回答。",
+      "en": "What struck me most with ROTA: instead of making the hood bigger, let the intake move toward the fumes. Reframing the problem from suction to direction also let the form slim down.\n\nA rotating body brings new questions, though — whether grease will jam the bearings, or whether the camera can see through steam. For now these are assumptions that only a prototype can answer."
+    }
   },
   {
     "cover": "portfolio/S__4628507.jpg",
@@ -395,7 +399,11 @@
           "en": "Exploded View"
         }
       }
-    ]
+    ],
+    "reflection": {
+      "zh": "回收的關鍵不只在材料，而在現場的人願不願意多做一個動作。所以分離必須夠簡單：一個拉環、一次往下拉，不用想也不用碰針。\n\n指示窗讓我學到，設計除了讓人「可以做」，也要清楚告訴人「什麼時候不能做」。結構強度和實際臨床流程還沒有驗證，是下一步最需要補的地方。",
+      "en": "Recycling depends not only on materials but on whether people on the ward will take one extra step. So separating had to be effortless: one ring, one downward pull, no thinking and no touching the needle.\n\nThe indicator window taught me that design has to make clear when not to act, as much as making action possible. Structural strength and real clinical workflow are still unverified, and that is the most important next step."
+    }
   },
   {
     "cover": "portfolio/sip-hero.webp",
@@ -470,7 +478,11 @@
           "en": "Two Indicator Methods"
         }
       }
-    ]
+    ],
+    "reflection": {
+      "zh": "原本以為環保杯的問題是清洗，後來發現是信任：看不出來洗過沒有，人就不想用。讓使用者親手壓一下，比任何標語都直接。\n\n要留意的是，記號回彈只能證明杯子受過高溫，不等於一定乾淨；形狀記憶能撐過多少次循環也還沒測過。",
+      "en": "I first assumed the problem with reusable cups was washing; it turned out to be trust. If you cannot tell whether a cup has been washed, you would rather not use it, and pressing the marker yourself says more than any slogan.\n\nThe caveat: a recovered marker only proves the cup saw high heat, not that it is clean, and I have not yet tested how many cycles the shape memory will survive."
+    }
   },
   {
     "cover": "portfolio/mini-vw-bus.webp",
